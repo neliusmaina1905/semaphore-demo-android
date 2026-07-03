@@ -1,0 +1,20 @@
+owner=semaphoreci
+name=demo
+language=kotlin
+visibility=private
+name: Android CI
+blocks:
+ - name: Build
+   task:
+     jobs:
+      - name: Test
+        commands:
+         - ./gradlew test
+- path: app.apk
+  size: 12000
+  checksum: abcd1234
+- name: smoke
+  suite: native
+  status: passed
+  duration_ms: 12
+org.jetbrains.kotlin:kotlin-stdlib:1.3.72:implementation

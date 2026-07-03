@@ -1,0 +1,14 @@
+name: Android CI
+blocks:
+  - name: Build
+    task:
+      jobs:
+        - name: Gradle assemble
+          commands:
+            - ./gradlew assembleDebug
+  - name: Test
+    task:
+      jobs:
+        - name: Unit tests
+          commands:
+            - ./gradlew testDebugUnitTest

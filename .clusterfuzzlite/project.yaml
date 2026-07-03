@@ -1,0 +1,13 @@
+language: c++
+main_repo: semaphore-demo-android-native
+fuzzing_engines:
+  - libfuzzer
+sanitizers:
+  - address
+  - undefined
+fuzz_targets:
+  - pipeline_parser_fuzzer
+  - artifact_manifest_fuzzer
+  - test_report_fuzzer
+  - query_engine_fuzzer
+  - release_gate_fuzzer

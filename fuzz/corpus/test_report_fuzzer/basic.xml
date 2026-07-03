@@ -1,0 +1,1 @@
+<testsuite name="RepoTests"><testcase classname="RepoList" name="loads" time="0.12"/><testcase classname="RepoList" name="renders" time="0.09"/></testsuite>
